@@ -32,7 +32,7 @@ outputs:
           else:
             - libtool
             - make
-            - pkg-config
+            - pkgconf
       host:
         - if: unix
           then:
@@ -71,7 +71,7 @@ outputs:
             - ninja
           else:
             - make
-            - pkg-config
+            - pkgconf
       host:
         - if: unix
           then:
