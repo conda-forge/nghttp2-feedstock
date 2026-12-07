@@ -12,7 +12,7 @@ source:
   sha256: 0cdd35ecec77919b4b7b245f87fe8d2216e3d62da854eb0838c594ff058042fc
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - staging:
@@ -32,7 +32,7 @@ outputs:
           else:
             - libtool
             - make
-            - pkg-config
+            - pkgconf
       host:
         - if: unix
           then:
@@ -71,7 +71,7 @@ outputs:
             - ninja
           else:
             - make
-            - pkg-config
+            - pkgconf
       host:
         - if: unix
           then:
