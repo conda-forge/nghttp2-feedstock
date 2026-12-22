@@ -57,20 +57,6 @@ Current build status
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/nghttp2-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_openssl4" alt="variant">
                 </a>
               </td>
-            </tr><tr>
-              <td>osx_arm64_openssl3.5</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7297&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/nghttp2-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_openssl3.5" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_openssl4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7297&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/nghttp2-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_openssl4" alt="variant">
-                </a>
-              </td>
             </tr>
           </tbody>
         </table>
